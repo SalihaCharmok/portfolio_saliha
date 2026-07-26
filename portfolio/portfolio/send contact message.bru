@@ -1,0 +1,20 @@
+meta {
+  name: send contact message
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://127.0.0.1:8000/api/contact
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Max Mustermann",
+    "email": "max@example.com",
+    "subject": "Anfrage Portfolio",
+    "message": "Hallo Saliha, ich interessiere mich für Webdesign."
+  }
+}

@@ -1,0 +1,15 @@
+meta {
+  name: delete projects
+  type: http
+  seq: 4
+}
+
+delete {
+  url: http://127.0.0.1:8000/api/projects/1
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: 1|Ahscv9fSGrZTthvb71aL49xfqVmepZbroLQZ648r8225cfc2
+}

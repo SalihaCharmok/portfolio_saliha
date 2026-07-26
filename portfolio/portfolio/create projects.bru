@@ -1,0 +1,26 @@
+meta {
+  name: create projects
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://127.0.0.1:8000/api/projects
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: 1|Ahscv9fSGrZTthvb71aL49xfqVmepZbroLQZ648r8225cfc2
+}
+
+body:json {
+  {
+    "title": "KS Transport",
+    "slug": "ks-transport",
+    "description": "Autotransport Website mit Laravel API",
+    "image": "ks.jpg",
+    "tech_stack": "Laravel, MySQL, Sanctum",
+    "live_url": "https://ks-transport.ch"
+  }
+}

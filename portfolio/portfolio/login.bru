@@ -1,0 +1,22 @@
+meta {
+  name: login
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://127.0.0.1:8000/api/login
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: 1|Ahscv9fSGrZTthvb71aL49xfqVmepZbroLQZ648r8225cfc2
+}
+
+body:json {
+  {
+    "email": "test@test.ch",
+    "password": "password123"
+  }
+}
